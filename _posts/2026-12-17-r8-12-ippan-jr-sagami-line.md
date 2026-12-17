@@ -1,6 +1,6 @@
 ---
 title: "JR相模線について　暫定質疑録"
-date: 2026-12-17 17:30:00 +0900
+date: 2026-12-17 17:06:00 +0900
 categories: [議会]
 tags: [一般質問]
 permalink: /blog/r8-12-ippan-jr-sagami-line/
